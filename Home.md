@@ -9,6 +9,7 @@ cd hello
 touch hello.html
 ФАЙЛ: HELLO.HTML
 Hello, World
+
 02Створіть репозиторій
 Зараз у вас є каталог з одним файлом. Щоб створити git репозиторій з цього каталогу, виконайте команду git init.
 
@@ -17,6 +18,8 @@ git init
 РЕЗУЛЬТАТ:
 $ git init
 Initialized empty Git repository in /Users/alex/Documents/Presentations/githowto/auto/hello/.git/
+
+
 03Додайте сторінку у репозиторій
 Зараз давайте додамо в репозитарій сторінку «Hello, World».
 
